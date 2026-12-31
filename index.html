@@ -47,7 +47,7 @@ a{color:inherit}
 .mark span{color:var(--brass)}
 .yt{font-size:14px;color:var(--brass-lt);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
 .hero-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:8px;padding-bottom:150px;position:relative;z-index:1}
-.desc{color:var(--brass-lt);font-size:15px;margin-bottom:14px}
+.desc{color:var(--brass-lt);font-size:14px;margin-top:4px}
 .hero h1{font-size:clamp(46px,11vw,92px);letter-spacing:-.01em}
 .fear{font-family:var(--serif);font-style:italic;font-size:clamp(21px,4.6vw,28px);color:rgba(246,239,226,.78);margin-top:18px;max-width:22em}
 .promise{margin-top:22px;padding:16px 0 16px 18px;border-left:2px solid var(--brass);max-width:30em}
@@ -116,13 +116,16 @@ footer{background:var(--deep);color:rgba(246,239,226,.55);font-size:13px;text-al
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap top">
-    <a class="mark" href="#top" id="top">Before You Move <span>Edmonton</span></a>
+<main>
+<section class="hero" id="top">
+  <header class="wrap top">
+    <div class="brand">
+      <a class="mark" href="#top">Before You Move <span>Edmonton</span></a>
+      <p class="desc">Moving to Edmonton, Made Easy.</p>
+    </div>
     <a class="yt" href="https://www.youtube.com/@beforeyoumove.edmonton" target="_blank" rel="noopener">YouTube</a>
-  </div>
+  </header>
   <div class="wrap hero-body">
-    <p class="desc">Moving to Edmonton, Made Easy.</p>
     <h1>Land soft in Edmonton.</h1>
     <p class="fear">You land at −30, at night, knowing no one.</p>
     <div class="promise">
@@ -144,9 +147,8 @@ footer{background:var(--deep);color:rgba(246,239,226,.55);font-size:13px;text-al
     <g fill="#D9BD86"><circle cx="1180" cy="34" r="2"/></g>
     <path fill="none" stroke="#D9BD86" stroke-width="1" stroke-dasharray="2 6" opacity=".6" d="M1060 70 Q1120 46 1180 34"/>
   </svg>
-</header>
+</section>
 
-<main>
   <section id="packages" class="on-light">
     <div class="wrap">
       <p class="kicker">Concierge for your move to Edmonton</p>
