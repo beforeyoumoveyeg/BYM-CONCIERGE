@@ -104,10 +104,11 @@ section{padding:84px 0}
 .book .h2{margin:0 auto}
 .book .sub{color:rgba(246,239,226,.78);margin:14px auto 0}
 .book .cta{margin-top:30px}
-.ways{list-style:none;padding:0;margin:42px auto 0;max-width:640px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));border-top:1px solid var(--line)}
+.ways{list-style:none;padding:0;margin:42px auto 0;max-width:420px;display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line)}
+@media(min-width:820px){.ways{max-width:860px;grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ways li{padding:18px 8px;border-bottom:1px solid var(--line)}
 .ways small{display:block;font-size:13px;color:var(--brass-lt)}
-.ways a{text-decoration:none;font-size:16px;border-bottom:1px solid transparent;overflow-wrap:anywhere;display:inline-block;padding:6px 0}
+.ways a{text-decoration:none;font-size:16px;border-bottom:1px solid transparent;overflow-wrap:break-word;display:inline-block;padding:6px 0}
 .ways a:hover{border-bottom-color:var(--brass)}
 .sign{font-family:var(--serif);font-style:italic;font-size:clamp(30px,6vw,44px);color:var(--brass-lt);margin-top:64px}
 footer{background:var(--deep);color:rgba(246,239,226,.55);font-size:13px;text-align:center;padding:0 0 34px}
